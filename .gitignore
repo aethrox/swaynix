@@ -1,0 +1,25 @@
+# Nix build results
+result
+result-*
+
+# Nix garbage collection
+/nix/store/
+/nix/var/
+
+# Flake lock file (optional - some prefer to commit it)
+# flake.lock
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+*.code-workspace
+
+# Local configuration overrides
+local.nix
+local/
