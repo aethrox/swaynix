@@ -41,6 +41,8 @@ A modular NixOS flake configuration with Sway window manager, Home Manager integ
 
 ## Usage
 
+Installing on a fresh machine? See [INSTALL.md](INSTALL.md) for a full walkthrough (disk partitioning, bus ID detection, first boot).
+
 ### Building the Configuration
 
 ```bash
