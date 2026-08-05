@@ -2,6 +2,8 @@
 
 A modular NixOS flake configuration with Sway window manager, Home Manager integration, hybrid graphics support, and theme switching capabilities.
 
+> **Status:** work in progress. This config runs on my own machine, but I haven't fully verified it end to end on a clean install, so parts of it may be incomplete or need adjustment for your hardware. Review the files before applying, especially `nixos/hardware.nix` and `nixos/users.nix`.
+
 ## Structure
 
 ```
