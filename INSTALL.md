@@ -159,7 +159,7 @@ Update the username in `flake.nix` and `home/home.nix` as well.
 
 ## V. Run the Installer
 
-Generate baseline hardware config (optional — filesystems are managed by the flake, but this can be useful for some hardware settings):
+Generate baseline hardware config (optional: filesystems are managed by the flake, but this can be useful for some hardware settings):
 
 ```bash
 nixos-generate-config --root /mnt --no-filesystems
